@@ -1,0 +1,39 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: "arial" , cursive;
+    background-color: black;
+}
+.container{
+   display: flex;
+}
+.container .eyes{
+    position: relative;
+    width: 100px;
+    height: 100px;
+    display: block;
+    background-color: white;
+    margin: 0 20px;
+    border-radius: 50%;
+    box-shadow: 0 5px 45px #000000,
+    inset 0 0 0 20px white;
+}
+.container .eyes::before{
+    content: "";
+    position: absolute;
+    top:50px;
+    left:35px;
+    transform: translate(calc(-50% + var(--pupil-x, 0px)), calc(-50% + var(--pupil-y, 0px)));
+    width:40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: black;
+    box-sizing: border-box;
+     }
